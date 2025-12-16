@@ -46,7 +46,7 @@ of log.
 ### 5. Clone ```scala-log-analyzer``` repository
 Open terminal and run command
 ````
-git clone https://github.com/hnjaman/scala-log-analyzer.git
+git clone https://github.com/anurag23s/log-analytics-engine 
 ````
 In your current directory ``scala-log-analyzer`` directory will be created with two separate project inside it 
 as ``log-analyzer`` for backend server and ``log-analyzer-ui`` for user interface.
@@ -122,7 +122,3 @@ If you hover your cursor to the blue block on the histogram you see datetime and
 
 ###### THE END
 
-# Copyright & License
-
-MIT License, see the link: [LICENSE](https://github.com/hnjaman/scala-log-analyzer/blob/main/LICENSE) 
-file for details.
